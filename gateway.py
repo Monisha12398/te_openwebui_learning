@@ -7,7 +7,7 @@ from datetime import datetime
 app = FastAPI(title="TE Demo Factory Gateway")
 
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
-LAT = 49.8728  # Darmstadt approx – change if you want
+LAT = 49.8728  
 LON = 8.6512
 
 
